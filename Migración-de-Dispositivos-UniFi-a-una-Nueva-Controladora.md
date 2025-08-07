@@ -1,5 +1,3 @@
-# Migración de Dispositivos UniFi a una Nueva Controladora
-
 Este documento describe el proceso paso a paso para migrar dispositivos UniFi desde una controladora antigua a una nueva, manteniendo su configuración y conectividad.
 
 ## 1. Realizar Backup de la Controladora Antigua
