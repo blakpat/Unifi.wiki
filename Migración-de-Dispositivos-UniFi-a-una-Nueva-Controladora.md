@@ -1,5 +1,18 @@
 Este documento describe el proceso paso a paso para migrar dispositivos UniFi desde una controladora antigua a una nueva, manteniendo su configuración y conectividad.
 
+## Índice
+
+| Paso | Descripción |
+|------|-------------|
+| [1](#1-realizar-backup-de-la-controladora-antigua) | Realizar backup de la controladora antigua |
+| [2](#2-restaurar-el-backup-en-la-nueva-controladora) | Restaurar el backup en la nueva controladora |
+| [3](#3-habilitar-el-acceso-ssh-en-la-controladora-antigua) | Habilitar el acceso SSH |
+| [4](#4-reasignar-dispositivos-a-la-nueva-controladora) | Reasignar dispositivos a la nueva controladora |
+| [5](#5-verificar-conexión-en-la-nueva-controladora) | Verificar conexión en la nueva controladora |
+| [6](#6-eliminar-el-dispositivo-de-la-controladora-antigua) | Eliminar el dispositivo de la controladora antigua |
+| [7](#7-confirmar-la-conexión-en-la-nueva-controladora) | Confirmar la conexión final |
+| [Notas Finales](#notas-finales) | Consideraciones adicionales |
+
 ## 1. Realizar Backup de la Controladora Antigua
 
 1. Accede a la controladora antigua desde el navegador:  
